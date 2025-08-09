@@ -3,4 +3,8 @@
 *.gpu
 *.ptx
 *.cubin
-*.fatbin
+*.fatbin 
+.vscode
+
+/build/
+/build/*
